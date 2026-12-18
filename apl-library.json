@@ -1,0 +1,20 @@
+{
+  "name": "grafana_api",
+  "package": "grafana-api-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة grafana_api للغة APL",
+  "description": "مكتبة grafana_api للغة APL. كلمات عربية للغة APL تلف حزمة grafana_api.",
+  "entry": "grafana_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grafana-api-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grafana_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grafana_api"
+}
